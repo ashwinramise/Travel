@@ -1,0 +1,101 @@
+﻿No.,Continent,Country,Entry Condition,Best Visa to Use,Exp. Rating,Cost Rating,Combined Rating
+1,North America,Mexico,Visa-Free (180 days),US Visa,9,10,9.5
+2,North America,Costa Rica,Visa-Free (30 days),US Visa,9,9,9
+53,Asia,Vietnam,e-Visa,Indian Passport,9,9,9
+56,South America,Argentina,e-Visa (AVE),US Visa,9,9,9
+9,South America,Colombia,Visa-Free (90 days),US Visa,8,9,8.5
+61,Asia,Cambodia,e-Visa,Indian Passport,8,9,8.5
+62,Asia,Indonesia,e-Visa,Indian Passport,8,9,8.5
+64,Asia,Uzbekistan,e-Visa,Indian Passport,8,9,8.5
+84,Asia,Laos,VOA,Indian Passport,8,9,8.5
+7,South America,Peru,Visa-Free (180 days),US Visa,9,8,8.5
+8,South America,Chile,Visa-Free (90 days),US Visa,9,8,8.5
+55,Europe/Asia,Turkey,e-Visa,US Visa,9,8,8.5
+82,Africa,Egypt,VOA,Indian Passport,9,8,8.5
+52,Asia,Japan,e-Visa (Online),Indian Passport,10,7,8.5
+12,North America,Dominican Republic,Visa-Free (Tourist Card),US Visa,7,9,8
+13,North America,Panama,Visa-Free (30 days),US Visa,7,9,8
+14,North America,Guatemala,Visa-Free (90 days),US Visa,7,9,8
+66,Asia,Kyrgyzstan,e-Visa,Indian Passport,7,9,8
+85,South America,Bolivia,VOA,Indian Passport,7,9,8
+10,Asia,Philippines,Visa-Free (14 days),US Visa,8,8,8
+11,Europe,Georgia,Visa-Free (90 days),US Visa,8,8,8
+15,North America,Belize,Visa-Free (30 days),US Visa,8,8,8
+17,Europe,Montenegro,Visa-Free (30 days),US Visa,8,8,8
+19,Asia,Nepal,Visa-Free (Unlimited),Indian Passport,8,8,8
+58,Asia,Sri Lanka,eTA / e-Visa,Indian Passport,8,8,8
+3,Asia,Thailand,Visa-Free (60 days),Indian Passport,9,7,8
+6,Asia,Taiwan,Travel Auth. Certificate (Free),US Visa,9,7,8
+54,Africa,Kenya,eTA (Visa Free status),Indian Passport,9,7,8
+75,Africa,Tanzania,e-Visa,Indian Passport,9,7,8
+83,Asia,Jordan,VOA,Indian Passport,9,7,8
+30,North America,El Salvador,Visa-Free (90 days),US Visa,6,9,7.5
+32,North America,Nicaragua,Visa-Free (90 days),US Visa,6,9,7.5
+16,Europe,Albania,Visa-Free (90 days),US Visa,7,8,7.5
+27,Asia,Kazakhstan,Visa-Free (14 days),Indian Passport,7,8,7.5
+34,Europe,Bosnia & Herzegovina,Visa-Free (30 days),US Visa,7,8,7.5
+43,South America,Uruguay,Visa-Free (90 days),Canadian Visa,7,8,7.5
+49,North America,St. Vincent & Grenadines,Visa-Free (90 days),Indian Passport,7,8,7.5
+65,Asia,Azerbaijan,e-Visa,Indian Passport,7,8,7.5
+68,Asia,Armenia,e-Visa,Indian Passport,7,8,7.5
+89,Africa,Tunisia,VOA,Indian Passport,7,8,7.5
+4,Asia,Malaysia,Visa-Free (30 days),Indian Passport,8,7,7.5
+87,Africa,Rwanda,VOA,Indian Passport,8,7,7.5
+5,Asia,South Korea,Visa-Free Transit (30 days),US Visa,9,6,7.5
+20,Asia,Bhutan,Visa-Free (14 days),Indian Passport,9,6,7.5
+80,Asia,United Arab Emirates,VOA (14 days),US Visa,9,6,7.5
+31,North America,Honduras,Visa-Free (90 days),US Visa,5,9,7
+18,Europe,Serbia,Visa-Free (90 days),Indian Passport,6,8,7
+24,North America,Jamaica,Visa-Free (30 days),Indian Passport,6,8,7
+33,Europe,North Macedonia,Visa-Free (15 days),US Visa,6,8,7
+45,North America,Dominica,Visa-Free (6 months),Indian Passport,6,8,7
+50,North America,Trinidad and Tobago,Visa-Free (90 days),Indian Passport,6,8,7
+67,Asia,Tajikistan,e-Visa,Indian Passport,6,8,7
+90,Asia,Myanmar,VOA,Indian Passport,6,8,7
+48,North America,Saint Kitts and Nevis,Visa-Free (90 days),Indian Passport,7,7,7
+59,Asia,Oman,e-Visa,US Visa,7,7,7
+72,Africa,Zambia,e-Visa,Indian Passport,7,7,7
+73,Africa,Zimbabwe,e-Visa,Indian Passport,7,7,7
+74,Africa,Uganda,e-Visa,Indian Passport,7,7,7
+76,Africa,Madagascar,e-Visa,Indian Passport,7,7,7
+88,Africa,Ethiopia,VOA,Indian Passport,7,7,7
+92,Africa,Cape Verde,VOA,Indian Passport,7,7,7
+21,Africa,Mauritius,Visa-Free (90 days),Indian Passport,8,6,7
+26,Oceania,Fiji,Visa-Free (120 days),Indian Passport,8,6,7
+28,Asia,Qatar,Visa Waiver (30 days),Indian Passport,8,6,7
+44,Africa,Seychelles,Visa-Free (30 days),Indian Passport,8,6,7
+86,North America,Saint Lucia,VOA,Indian Passport,8,6,7
+22,Asia,Maldives,Visa-Free (90 days),Indian Passport,9,5,7
+69,Europe,Moldova,e-Visa,Indian Passport,5,8,6.5
+63,Europe/Asia,Russia,e-Visa,Indian Passport,6,7,6.5
+96,Africa,Mozambique,VOA,Indian Passport,6,7,6.5
+25,North America,Barbados,Visa-Free (90 days),Indian Passport,7,6,6.5
+35,North America,Aruba,Visa-Free (30 days),US Visa,7,6,6.5
+36,North America,Curacao,Visa-Free (30 days),US Visa,7,6,6.5
+37,North America,St. Maarten,Visa-Free (30 days),US Visa,7,6,6.5
+51,Oceania,Vanuatu,Visa-Free (30 days),Indian Passport,7,6,6.5
+70,North America,Antigua & Barbuda,e-Visa,US Visa,7,6,6.5
+81,Asia,Saudi Arabia,VOA,US Visa,7,6,6.5
+98,Oceania,Samoa,VOA,Indian Passport,7,6,6.5
+97,Oceania,Palau,VOA,Indian Passport,8,5,6.5
+57,Asia,Singapore,e-Visa,Indian Passport,9,4,6.5
+77,Africa,Benin,e-Visa,Indian Passport,5,7,6
+100,Africa,Togo,VOA,Indian Passport,5,7,6
+29,Africa,Senegal,Visa-Free (90 days),Indian Passport,6,6,6
+60,Asia,Bahrain,e-Visa,US Visa,6,6,6
+71,Africa,Sao Tome & Principe,e-Visa,US Visa,6,6,6
+91,Asia,Timor-Leste,VOA,Indian Passport,6,6,6
+93,Africa,Comoros,VOA,Indian Passport,6,6,6
+23,North America,Bahamas,Visa-Free (90 days),US Visa,7,5,6
+46,North America,Haiti,Visa-Free (90 days),Indian Passport,2,9,5.5
+94,Africa,Guinea-Bissau,VOA,Indian Passport,4,7,5.5
+95,Africa,Mauritania,VOA,Indian Passport,5,6,5.5
+47,Oceania,Micronesia,Visa-Free (30 days),Indian Passport,6,5,5.5
+42,North America,Anguilla,Visa-Free (90 days),US Visa,7,4,5.5
+38,North America,Bermuda,Visa-Free (45 days),US Visa,8,3,5.5
+39,North America,Cayman Islands,Visa-Free (30 days),US Visa,8,3,5.5
+40,North America,Turks & Caicos,Visa-Free (90 days),US Visa,8,3,5.5
+41,North America,British Virgin Islands,Visa-Free (180 days),US Visa,8,3,5.5
+79,Africa,Gabon,e-Visa,Indian Passport,5,5,5
+99,Oceania,Tuvalu,VOA,Indian Passport,5,5,5
+78,Africa,Djibouti,e-Visa,Indian Passport,4,5,4.5
